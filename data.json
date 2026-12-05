@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:18:35.294540+00:00",
+  "generated_at": "2026-12-05T02:07:27.362997+00:00",
   "benchmark": "SPY",
   "params": {
     "zscore_window": 12,
@@ -9,6 +9,10 @@
     "XLK": {
       "full_name": "Tecnología",
       "tail": [
+        [
+          0.036,
+          0.494
+        ],
         [
           -1.44,
           -0.983
@@ -36,17 +40,17 @@
         [
           1.323,
           1.222
-        ],
-        [
-          -0.247,
-          -0.707
         ]
       ],
-      "quadrant": "Rezagando"
+      "quadrant": "Liderando"
     },
     "XLF": {
       "full_name": "Financiero",
       "tail": [
+        [
+          -0.924,
+          -0.405
+        ],
         [
           0.552,
           0.485
@@ -74,17 +78,17 @@
         [
           -1.5,
           -0.812
-        ],
-        [
-          -0.241,
-          0.845
         ]
       ],
-      "quadrant": "Mejorando"
+      "quadrant": "Rezagando"
     },
     "XLV": {
       "full_name": "Salud",
       "tail": [
+        [
+          -0.825,
+          -0.071
+        ],
         [
           1.732,
           1.938
@@ -112,17 +116,17 @@
         [
           -0.949,
           -0.378
-        ],
-        [
-          0.823,
-          1.605
         ]
       ],
-      "quadrant": "Liderando"
+      "quadrant": "Rezagando"
     },
     "XLY": {
       "full_name": "Consumo discrecional",
       "tail": [
+        [
+          0.752,
+          -1.015
+        ],
         [
           1.58,
           0.579
@@ -150,10 +154,6 @@
         [
           0.134,
           -1.123
-        ],
-        [
-          1.183,
-          -0.404
         ]
       ],
       "quadrant": "Debilitando"
@@ -161,6 +161,10 @@
     "XLP": {
       "full_name": "Consumo básico",
       "tail": [
+        [
+          0.462,
+          -0.398
+        ],
         [
           1.122,
           0.368
@@ -188,17 +192,17 @@
         [
           -0.748,
           -0.195
-        ],
-        [
-          0.471,
-          1.238
         ]
       ],
-      "quadrant": "Liderando"
+      "quadrant": "Rezagando"
     },
     "XLE": {
       "full_name": "Energía",
       "tail": [
+        [
+          -1.034,
+          -0.432
+        ],
         [
           -0.336,
           -0.645
@@ -226,17 +230,17 @@
         [
           -0.083,
           0.076
-        ],
-        [
-          1.038,
-          0.751
         ]
       ],
-      "quadrant": "Liderando"
+      "quadrant": "Mejorando"
     },
     "XLI": {
       "full_name": "Industrial",
       "tail": [
+        [
+          0.296,
+          -0.435
+        ],
         [
           -0.004,
           -0.869
@@ -264,48 +268,6 @@
         [
           2.081,
           1.963
-        ],
-        [
-          1.897,
-          1.149
-        ]
-      ],
-      "quadrant": "Liderando"
-    },
-    "XLB": {
-      "full_name": "Materiales",
-      "tail": [
-        [
-          0.421,
-          1.554
-        ],
-        [
-          2.477,
-          1.861
-        ],
-        [
-          2.069,
-          2.182
-        ],
-        [
-          0.948,
-          0.628
-        ],
-        [
-          0.038,
-          -1.548
-        ],
-        [
-          -0.21,
-          -1.678
-        ],
-        [
-          0.639,
-          -0.267
-        ],
-        [
-          1.841,
-          1.419
         ]
       ],
       "quadrant": "Liderando"
@@ -313,6 +275,10 @@
     "XLU": {
       "full_name": "Utilities",
       "tail": [
+        [
+          0.705,
+          -0.305
+        ],
         [
           0.892,
           -0.279
@@ -340,10 +306,6 @@
         [
           0.376,
           0.53
-        ],
-        [
-          1.014,
-          1.061
         ]
       ],
       "quadrant": "Liderando"
@@ -351,6 +313,10 @@
     "XLC": {
       "full_name": "Comunicación",
       "tail": [
+        [
+          -0.129,
+          -0.959
+        ],
         [
           1.6,
           0.405
@@ -378,10 +344,6 @@
         [
           0.263,
           -1.772
-        ],
-        [
-          0.716,
-          -1.277
         ]
       ],
       "quadrant": "Debilitando"
@@ -389,6 +351,10 @@
     "SMH": {
       "full_name": "Semiconductores",
       "tail": [
+        [
+          0.085,
+          0.674
+        ],
         [
           -1.511,
           -0.725
@@ -416,17 +382,17 @@
         [
           1.007,
           0.884
-        ],
-        [
-          -0.417,
-          -0.883
         ]
       ],
-      "quadrant": "Rezagando"
+      "quadrant": "Liderando"
     },
     "ITA": {
       "full_name": "Aeroespacial y Defensa",
       "tail": [
+        [
+          -0.424,
+          -0.355
+        ],
         [
           -0.66,
           -0.589
@@ -454,10 +420,6 @@
         [
           2.134,
           1.527
-        ],
-        [
-          1.912,
-          1.43
         ]
       ],
       "quadrant": "Liderando"
